@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hola, soy Almudena
 
-<!--
-**Agodoy2002/Agodoy2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de informática  
+💻 Aprendiendo programación  
+📍 España  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mí
+
+- 🌱 Actualmente aprendiendo Git y GitHub
+- 💡 Interesado en desarrollo web
+- 🎯 Quiero convertirme en desarrollador
+
+---
+
+## 🛠️ Tecnologías que estoy aprendiendo
+
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+
+---
+
+## 📫 Contacto
+
+GitHub: https://github.com/Agodoy2002
